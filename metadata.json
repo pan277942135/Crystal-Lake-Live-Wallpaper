@@ -1,0 +1,6 @@
+{
+  "name": "渔见·晶澈湖境",
+  "description": "高品质动态水境背景 Demo，集成OpenGL ES 3.0水膜、焦散与浮动气泡动效",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
